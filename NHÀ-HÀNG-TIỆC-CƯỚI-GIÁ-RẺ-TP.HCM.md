@@ -6,6 +6,7 @@ Trung tâm hội nghị tiệc cưới đáp ứng đầy đủ những yếu t�
 Sảnh tiệc sang trọng
 
 [![https://i.imgur.com/mvHXGHl.jpg](https://i.imgur.com/mvHXGHl.jpg)](http://queenplaza.vn/nha-hang-tiec-cuoi-gia-re-thanh-pho-ho-chi-minh/)
+
 Tất cả sảnh tiệc ở nhà hàng tiệc cưới giá tốt tại tp.Hồ Chí Minh Queen Plaza đều được xây dựng theo phong cách Châu Âu sang trọng, sở hữu tông màu trắng chủ đạo và kiến trúc trần cao kết hợp đèn treo cỡ lớn. Hành lang rộng thoáng, thuận tiện cho việc bày trí và đón tiếp quan khách.
 
 Trang trí hiện đại
